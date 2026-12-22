@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "494945188156",
+    "project_id": "migrane-mate",
+    "storage_bucket": "migrane-mate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494945188156:android:4d592b6a1f8ed9dc678639",
+        "android_client_info": {
+          "package_name": "com.example.migraine_mate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "494945188156-ca6foo58v10cl1dmho6n2h36ahf1t43g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV_vUTjn7dAaV53Rc96ViTjTKvdamPHWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "494945188156-ca6foo58v10cl1dmho6n2h36ahf1t43g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

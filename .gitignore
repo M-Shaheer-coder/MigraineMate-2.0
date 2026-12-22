@@ -1,0 +1,12 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+firebase_options.dart
+lib/firebase_options.dart
+functions/node_modules/
+.env
+# Widget Preview related
+.widget_preview/
